@@ -1,0 +1,3 @@
+[2026-02-20 11:59:05] Car Loan EMI: 131525.0 | Interest M1: 11875.000000000002 | Principal M1: 119650.0
+[2026-02-20 11:59:10] Home Loan EMI: ₹7,82,826
+[2026-02-20 11:59:19] Home Loan amortization table stored in Excel.
